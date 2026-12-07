@@ -1,3 +1,9 @@
+# 8.1.1
+* ID-320: validator update and v8.1.1 by @karlnaden in https://github.com/onc-healthit/onc-certification-g10-test-kit/pull/771
+
+# 8.1.0
+* ID-255: Require "." after resource type when matching granted scopes by @alexd-leaporbit in https://github.com/onc-healthit/onc-certification-g10-test-kit/pull/766
+
 # 8.0.7
 * Upgrade inferno_core to 1.4.3, SMART to 1.0.3, US Core to 1.1.6, and the validator to 1.0.84
 
