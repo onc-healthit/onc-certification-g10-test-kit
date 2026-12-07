@@ -4,6 +4,8 @@ source 'https://rubygems.org'
 
 gemspec
 
+gem 'us_core_test_kit', git: 'https://github.com/inferno-framework/us-core-test-kit.git', branch: 'id-320-validator-1.0.88'
+
 group :development, :test do
   gem 'debug'
   gem 'rubocop', '~> 1.9'
