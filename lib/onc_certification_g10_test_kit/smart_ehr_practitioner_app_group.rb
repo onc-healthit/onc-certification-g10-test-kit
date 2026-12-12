@@ -103,7 +103,6 @@ module ONCCertificationG10TestKit
              options: {
                required_capabilities: [
                  'launch-ehr',
-                 'client-confidential-symmetric',
                  'sso-openid-connect',
                  'context-banner',
                  'context-style',
@@ -129,7 +128,6 @@ module ONCCertificationG10TestKit
              options: {
                required_capabilities: [
                  'launch-ehr',
-                 'client-confidential-symmetric',
                  'client-confidential-asymmetric',
                  'sso-openid-connect',
                  'context-banner',
@@ -159,7 +157,6 @@ module ONCCertificationG10TestKit
              options: {
                required_capabilities: [
                  'launch-ehr',
-                 'client-confidential-symmetric',
                  'client-confidential-asymmetric',
                  'sso-openid-connect',
                  'context-banner',

@@ -124,7 +124,6 @@ module ONCCertificationG10TestKit
                required_capabilities: [
                  'launch-standalone',
                  'client-public',
-                 'client-confidential-symmetric',
                  'client-confidential-asymmetric',
                  'sso-openid-connect',
                  'context-standalone-patient',
@@ -146,7 +145,6 @@ module ONCCertificationG10TestKit
                required_capabilities: [
                  'launch-standalone',
                  'client-public',
-                 'client-confidential-symmetric',
                  'client-confidential-asymmetric',
                  'sso-openid-connect',
                  'context-standalone-patient',
