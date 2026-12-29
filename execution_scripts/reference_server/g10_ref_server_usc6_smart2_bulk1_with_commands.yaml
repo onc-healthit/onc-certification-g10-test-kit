@@ -8,21 +8,24 @@ sessions:
 
 comparison_config:
   normalized_strings:
-    - replacement: <INFERNO_HOST>
-      patterns:
-        - http://localhost:4567/inferno # local inferno core ruby
-        - http://localhost:4567 # local ruby
-        - http://localhost # local docker
-        - https://inferno.healthit.gov/suites # prod
-        - https://inferno-qa.healthit.gov/suites # qa
     - replacement: <REFERENCE_SERVER_URL>
       patterns:
         - https://inferno.healthit.gov/reference-server # prod reference server
         - https://inferno-qa.healthit.gov/reference-server # qa reference server
     - replacement: code_challenge=<CODE_CHALLENGE>
-      pattern: /code_challenge=[A-Za-z0-9+\/=_-]{43}/
+      pattern: /code_challenge=[A-Za-z0-9_-]{43}/
+    - replacement: <CODE_CHALLENGE>
+      pattern: /\A[A-Za-z0-9_-]{43}\z/
     - replacement: <UUID>
       pattern: /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i
+    - replacement: <JWT>
+      pattern: /eyJ[A-Za-z0-9_-]+\.eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]*/
+    - replacement: <EXP>
+      pattern: '/"exp\\*":\s*\K\d{10}/'
+    - replacement: <IAT>
+      pattern: '/"iat\\*":\s*\K\d{10}/'
+    - replacement: <BASE64_JSON>
+      pattern: /eyJ[A-Za-z0-9+\/_-]+={0,2}/
   alternate_expected_files:
     - file: g10_ref_server_usc6_smart2_bulk1_no_terminology_expected.json
       when:
